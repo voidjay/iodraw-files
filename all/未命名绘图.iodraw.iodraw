@@ -10,7 +10,7 @@
         <mxCell id="_swyWXSOepAVtQtVp7sP-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="_swyWXSOepAVtQtVp7sP-1" target="_swyWXSOepAVtQtVp7sP-2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="_swyWXSOepAVtQtVp7sP-1" value="原始知识" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="_swyWXSOepAVtQtVp7sP-1" value="原始知识（txt，pdf，图片。。。）" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="400" y="290" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="_swyWXSOepAVtQtVp7sP-2" value="知识库" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
